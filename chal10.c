@@ -17,7 +17,6 @@ int main(){
     }
        if (a==0)
         printf("%d est dans le tableau ! " , e );
-        else 
+       if (a!=0)
         printf("%d est n'est pas dans le tableau ! " , e );
-
     }
